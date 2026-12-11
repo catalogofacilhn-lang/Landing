@@ -172,14 +172,6 @@ header.top.scrolled{border-color:var(--linea);box-shadow:0 8px 30px -18px rgba(1
 .js .hero .ph{opacity:0;transform:translateY(40px) rotate(2deg);}
 .js.ready .hero .ph{opacity:1;transform:none;transition:opacity .8s var(--ease),transform 1.1s var(--ease);transition-delay:.35s;}
 
-/* ═══════════ CINTA ═══════════ */
-.cinta{background:var(--naranja);color:var(--tinta);overflow:hidden;padding:20px 0;white-space:nowrap;}
-.cinta-pista{display:inline-flex;animation:cinta 38s linear infinite;will-change:transform;}
-.cinta-pista span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,30px);letter-spacing:-.02em;}
-.cinta-pista i{width:14px;height:14px;border-radius:4px;background:var(--azul);flex:none;}
-.cinta-pista i:nth-child(odd){background:var(--tinta);}
-@keyframes cinta{to{transform:translateX(-50%);}}
-
 /* ═══════════ PARA QUIÉN ═══════════ */
 .rubros{border-top:1.5px solid var(--tinta);}
 .rubro{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 48px;align-items:baseline;padding:30px 4px;border-bottom:1px solid var(--linea);overflow:hidden;isolation:isolate;transition:padding .45s var(--ease);}
@@ -407,7 +399,7 @@ footer a:hover{color:var(--naranja);}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}
-  .cinta-pista,.hero-celdas i,.pulso::after{animation:none!important;}
+  .hero-celdas i,.pulso::after{animation:none!important;}
 }
 /* Movimiento reducido: la historia deja de fijarse y todo se muestra ya armado */
 .rm .story{height:auto;}
@@ -501,14 +493,6 @@ footer a:hover{color:var(--naranja);}
     </div>
   </div>
 </section>
-
-<!-- ═══════════ CINTA ═══════════ -->
-<div class="cinta" aria-hidden="true">
-  <div class="cinta-pista">
-    <span>Pedidos directo a tu WhatsApp<i></i>Todo Honduras<i></i>Listo en 3 a 5 días<i></i>Sin saber de computadoras<i></i>Un solo enlace para tu bio<i></i></span>
-    <span>Pedidos directo a tu WhatsApp<i></i>Todo Honduras<i></i>Listo en 3 a 5 días<i></i>Sin saber de computadoras<i></i>Un solo enlace para tu bio<i></i></span>
-  </div>
-</div>
 
 <!-- ═══════════ PARA QUIÉN ES ═══════════ -->
 <section class="sec" id="para-quien">
